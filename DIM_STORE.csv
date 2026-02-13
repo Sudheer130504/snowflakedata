@@ -1,0 +1,1001 @@
+STORE_ID,STORE_NAME,REGION
+1,Reliance Trends,South
+2,Croma Electronics,North
+3,Spencer's Retail,South
+4,Spencer's Retail,West
+5,Big Bazaar,Online
+6,Trends Footwear,National
+7,Poorvika Mobiles,East
+8,Croma Electronics,National
+9,Reliance Trends,West
+10,Amazon Store,East
+11,Reliance Smart,North
+12,Spencer's Retail,Online
+13,Reliance Trends,National
+14,Digital World Chennai,North
+15,Big Bazaar,East
+16,Digital World Chennai,North
+17,Poorvika Mobiles,West
+18,Big Bazaar,West
+19,Reliance Trends,North
+20,Reliance Digital,East
+21,Reliance Smart,National
+22,Reliance Digital,National
+23,Amazon Store,Online
+24,More Megastore,National
+25,DMart,West
+26,Poorvika Mobiles,South
+27,Reliance Trends,National
+28,Flipkart Hub,North
+29,Digital World Chennai,West
+30,More Megastore,National
+31,Reliance Smart,North
+32,Trends Footwear,East
+33,Reliance Trends,South
+34,Reliance Smart,West
+35,Trends Footwear,Online
+36,Spencer's Retail,Online
+37,Vijay Sales,South
+38,DMart,West
+39,Vijay Sales,North
+40,Reliance Smart,West
+41,Reliance Digital,Online
+42,More Megastore,East
+43,Reliance Trends,West
+44,Trends Footwear,National
+45,Poorvika Mobiles,Online
+46,Amazon Store,North
+47,Vijay Sales,South
+48,Reliance Digital,East
+49,Trends Footwear,National
+50,Poorvika Mobiles,South
+51,Spencer's Retail,East
+52,Sangeetha Mobiles,East
+53,More Megastore,Online
+54,Spencer's Retail,West
+55,Digital World Chennai,West
+56,Reliance Digital,West
+57,Reliance Smart,West
+58,Digital World Chennai,West
+59,Flipkart Hub,Online
+60,Reliance Trends,East
+61,Reliance Trends,Online
+62,Spencer's Retail,North
+63,DMart,South
+64,Croma Electronics,North
+65,DMart,Online
+66,Reliance Trends,Online
+67,Reliance Smart,Online
+68,Sangeetha Mobiles,National
+69,More Megastore,West
+70,Trends Footwear,National
+71,Reliance Trends,South
+72,Sangeetha Mobiles,Online
+73,Croma Electronics,East
+74,Poorvika Mobiles,Online
+75,Reliance Digital,East
+76,Sangeetha Mobiles,South
+77,Reliance Smart,East
+78,Croma Electronics,National
+79,Trends Footwear,National
+80,Vijay Sales,National
+81,Reliance Digital,North
+82,Digital World Chennai,South
+83,Reliance Smart,North
+84,DMart,North
+85,Croma Electronics,National
+86,Digital World Chennai,South
+87,Sangeetha Mobiles,National
+88,Big Bazaar,West
+89,Reliance Smart,East
+90,Spencer's Retail,South
+91,Sangeetha Mobiles,East
+92,More Megastore,South
+93,Croma Electronics,West
+94,Digital World Chennai,National
+95,Reliance Smart,National
+96,Trends Footwear,North
+97,Vijay Sales,East
+98,Big Bazaar,Online
+99,Vijay Sales,Online
+100,Croma Electronics,Online
+101,Spencer's Retail,East
+102,Reliance Digital,South
+103,Reliance Digital,North
+104,Spencer's Retail,National
+105,Vijay Sales,Online
+106,Big Bazaar,North
+107,Reliance Smart,Online
+108,More Megastore,North
+109,Digital World Chennai,West
+110,Reliance Smart,North
+111,Big Bazaar,West
+112,Reliance Trends,East
+113,Croma Electronics,North
+114,Croma Electronics,South
+115,Spencer's Retail,North
+116,Sangeetha Mobiles,National
+117,Reliance Smart,National
+118,Sangeetha Mobiles,National
+119,Poorvika Mobiles,Online
+120,DMart,East
+121,Trends Footwear,South
+122,DMart,National
+123,Poorvika Mobiles,East
+124,Big Bazaar,Online
+125,Digital World Chennai,West
+126,More Megastore,Online
+127,Vijay Sales,East
+128,Vijay Sales,Online
+129,Trends Footwear,Online
+130,Reliance Smart,Online
+131,DMart,West
+132,More Megastore,South
+133,Reliance Digital,National
+134,Big Bazaar,Online
+135,Reliance Smart,South
+136,Croma Electronics,West
+137,Spencer's Retail,Online
+138,DMart,National
+139,Reliance Smart,Online
+140,Croma Electronics,East
+141,Poorvika Mobiles,Online
+142,Spencer's Retail,North
+143,Reliance Smart,National
+144,Reliance Digital,East
+145,Big Bazaar,West
+146,Reliance Digital,West
+147,Reliance Smart,West
+148,Reliance Smart,West
+149,Reliance Digital,Online
+150,Vijay Sales,South
+151,Sangeetha Mobiles,North
+152,Amazon Store,North
+153,Croma Electronics,Online
+154,Vijay Sales,West
+155,Reliance Trends,West
+156,Vijay Sales,Online
+157,Spencer's Retail,South
+158,Sangeetha Mobiles,Online
+159,Spencer's Retail,Online
+160,Croma Electronics,National
+161,Vijay Sales,National
+162,Big Bazaar,South
+163,Trends Footwear,South
+164,Poorvika Mobiles,National
+165,Reliance Smart,Online
+166,Digital World Chennai,Online
+167,Reliance Trends,East
+168,Big Bazaar,North
+169,Sangeetha Mobiles,North
+170,Poorvika Mobiles,National
+171,Reliance Trends,North
+172,Spencer's Retail,South
+173,Vijay Sales,National
+174,Digital World Chennai,Online
+175,Sangeetha Mobiles,South
+176,DMart,West
+177,Sangeetha Mobiles,South
+178,Reliance Trends,South
+179,Spencer's Retail,West
+180,DMart,North
+181,Poorvika Mobiles,South
+182,Croma Electronics,Online
+183,Big Bazaar,West
+184,Reliance Digital,Online
+185,Trends Footwear,East
+186,Spencer's Retail,East
+187,Sangeetha Mobiles,West
+188,Vijay Sales,National
+189,Spencer's Retail,South
+190,Digital World Chennai,Online
+191,Trends Footwear,East
+192,Reliance Trends,North
+193,Croma Electronics,Online
+194,More Megastore,West
+195,Flipkart Hub,National
+196,Reliance Digital,South
+197,Reliance Smart,West
+198,Trends Footwear,East
+199,Big Bazaar,Online
+200,Spencer's Retail,National
+201,Digital World Chennai,East
+202,Amazon Store,North
+203,Poorvika Mobiles,East
+204,Reliance Smart,North
+205,Amazon Store,North
+206,Amazon Store,East
+207,Vijay Sales,Online
+208,Reliance Digital,Online
+209,Vijay Sales,National
+210,Digital World Chennai,North
+211,Digital World Chennai,North
+212,Reliance Trends,Online
+213,Reliance Smart,North
+214,Poorvika Mobiles,West
+215,Reliance Trends,East
+216,More Megastore,South
+217,Reliance Smart,Online
+218,Reliance Smart,Online
+219,Sangeetha Mobiles,Online
+220,Poorvika Mobiles,East
+221,Digital World Chennai,South
+222,Poorvika Mobiles,Online
+223,Vijay Sales,National
+224,Sangeetha Mobiles,National
+225,Poorvika Mobiles,Online
+226,Flipkart Hub,National
+227,Reliance Digital,North
+228,Reliance Trends,National
+229,Big Bazaar,South
+230,Reliance Smart,West
+231,Reliance Smart,East
+232,Reliance Smart,North
+233,Flipkart Hub,South
+234,Croma Electronics,East
+235,Sangeetha Mobiles,North
+236,Reliance Trends,West
+237,Vijay Sales,East
+238,Sangeetha Mobiles,National
+239,Reliance Trends,North
+240,Vijay Sales,National
+241,Poorvika Mobiles,South
+242,Croma Electronics,East
+243,Spencer's Retail,West
+244,Flipkart Hub,West
+245,Digital World Chennai,North
+246,Sangeetha Mobiles,National
+247,Reliance Smart,West
+248,Reliance Smart,Online
+249,Spencer's Retail,West
+250,Sangeetha Mobiles,Online
+251,DMart,National
+252,Reliance Digital,Online
+253,Flipkart Hub,West
+254,Vijay Sales,South
+255,Poorvika Mobiles,West
+256,Sangeetha Mobiles,South
+257,Digital World Chennai,North
+258,Reliance Smart,South
+259,Reliance Digital,West
+260,Reliance Smart,National
+261,Reliance Trends,East
+262,Spencer's Retail,Online
+263,More Megastore,Online
+264,Amazon Store,South
+265,Spencer's Retail,South
+266,Digital World Chennai,East
+267,Reliance Trends,National
+268,Trends Footwear,Online
+269,More Megastore,South
+270,Flipkart Hub,South
+271,Poorvika Mobiles,National
+272,Spencer's Retail,Online
+273,DMart,East
+274,Croma Electronics,Online
+275,DMart,Online
+276,Reliance Trends,South
+277,Amazon Store,South
+278,Reliance Trends,National
+279,Reliance Digital,East
+280,Big Bazaar,North
+281,Big Bazaar,Online
+282,DMart,South
+283,Croma Electronics,North
+284,Big Bazaar,National
+285,DMart,National
+286,Big Bazaar,Online
+287,Big Bazaar,East
+288,Vijay Sales,East
+289,Digital World Chennai,West
+290,Croma Electronics,National
+291,Amazon Store,West
+292,More Megastore,National
+293,Reliance Trends,East
+294,Vijay Sales,West
+295,Reliance Digital,National
+296,Croma Electronics,North
+297,Digital World Chennai,South
+298,Spencer's Retail,National
+299,Vijay Sales,National
+300,Trends Footwear,West
+301,DMart,Online
+302,Spencer's Retail,West
+303,Sangeetha Mobiles,South
+304,DMart,South
+305,More Megastore,National
+306,Big Bazaar,West
+307,Sangeetha Mobiles,East
+308,Reliance Smart,East
+309,Croma Electronics,Online
+310,Amazon Store,East
+311,Amazon Store,East
+312,Sangeetha Mobiles,East
+313,Sangeetha Mobiles,National
+314,Vijay Sales,West
+315,Poorvika Mobiles,Online
+316,Reliance Smart,North
+317,Amazon Store,National
+318,Amazon Store,Online
+319,Flipkart Hub,East
+320,Spencer's Retail,East
+321,Amazon Store,National
+322,Reliance Smart,National
+323,Reliance Digital,Online
+324,Sangeetha Mobiles,West
+325,Flipkart Hub,East
+326,Spencer's Retail,Online
+327,Big Bazaar,North
+328,Digital World Chennai,National
+329,DMart,East
+330,Croma Electronics,East
+331,Reliance Trends,East
+332,DMart,Online
+333,Reliance Trends,National
+334,Croma Electronics,South
+335,Reliance Smart,East
+336,DMart,National
+337,Amazon Store,South
+338,Reliance Trends,North
+339,Digital World Chennai,East
+340,Sangeetha Mobiles,Online
+341,Croma Electronics,Online
+342,More Megastore,West
+343,Sangeetha Mobiles,West
+344,Big Bazaar,North
+345,Trends Footwear,Online
+346,Vijay Sales,North
+347,Sangeetha Mobiles,Online
+348,More Megastore,East
+349,Amazon Store,Online
+350,Reliance Trends,North
+351,DMart,Online
+352,Digital World Chennai,East
+353,Big Bazaar,East
+354,Sangeetha Mobiles,East
+355,Amazon Store,Online
+356,Croma Electronics,East
+357,More Megastore,South
+358,Reliance Smart,National
+359,Reliance Trends,East
+360,Flipkart Hub,West
+361,Big Bazaar,West
+362,Spencer's Retail,North
+363,Reliance Digital,West
+364,Poorvika Mobiles,North
+365,More Megastore,National
+366,Reliance Smart,East
+367,Reliance Trends,West
+368,Trends Footwear,East
+369,Vijay Sales,Online
+370,Flipkart Hub,National
+371,Reliance Smart,Online
+372,Spencer's Retail,East
+373,Vijay Sales,West
+374,DMart,South
+375,Spencer's Retail,North
+376,Amazon Store,National
+377,Big Bazaar,National
+378,DMart,South
+379,Flipkart Hub,West
+380,Big Bazaar,National
+381,Spencer's Retail,Online
+382,Reliance Smart,Online
+383,Reliance Digital,North
+384,Reliance Trends,West
+385,Amazon Store,North
+386,Sangeetha Mobiles,South
+387,Amazon Store,National
+388,Digital World Chennai,East
+389,Amazon Store,National
+390,Flipkart Hub,National
+391,Amazon Store,South
+392,Spencer's Retail,East
+393,Reliance Smart,South
+394,Reliance Trends,National
+395,Flipkart Hub,West
+396,Reliance Smart,North
+397,Poorvika Mobiles,National
+398,Flipkart Hub,South
+399,Trends Footwear,North
+400,Sangeetha Mobiles,East
+401,DMart,West
+402,Vijay Sales,South
+403,More Megastore,North
+404,Croma Electronics,East
+405,Reliance Smart,South
+406,Amazon Store,West
+407,Sangeetha Mobiles,National
+408,Amazon Store,South
+409,Vijay Sales,West
+410,Reliance Digital,East
+411,Reliance Smart,North
+412,DMart,Online
+413,Reliance Trends,West
+414,Croma Electronics,West
+415,Reliance Trends,Online
+416,Vijay Sales,National
+417,Amazon Store,North
+418,DMart,East
+419,Trends Footwear,East
+420,More Megastore,West
+421,Vijay Sales,South
+422,Sangeetha Mobiles,South
+423,Reliance Trends,Online
+424,Digital World Chennai,North
+425,Digital World Chennai,West
+426,Reliance Smart,East
+427,Vijay Sales,Online
+428,Spencer's Retail,North
+429,Spencer's Retail,Online
+430,Spencer's Retail,West
+431,Digital World Chennai,North
+432,Reliance Smart,West
+433,Sangeetha Mobiles,East
+434,Poorvika Mobiles,National
+435,Trends Footwear,South
+436,Digital World Chennai,West
+437,Amazon Store,West
+438,DMart,North
+439,Amazon Store,Online
+440,Reliance Digital,East
+441,Flipkart Hub,South
+442,DMart,East
+443,Vijay Sales,West
+444,Trends Footwear,East
+445,Big Bazaar,North
+446,Croma Electronics,West
+447,Reliance Digital,Online
+448,Vijay Sales,North
+449,Big Bazaar,National
+450,Flipkart Hub,National
+451,Vijay Sales,South
+452,Sangeetha Mobiles,Online
+453,Reliance Digital,East
+454,Sangeetha Mobiles,North
+455,Reliance Smart,Online
+456,Amazon Store,Online
+457,DMart,Online
+458,Trends Footwear,Online
+459,Poorvika Mobiles,West
+460,Amazon Store,South
+461,Reliance Smart,West
+462,Trends Footwear,Online
+463,Reliance Digital,East
+464,Trends Footwear,Online
+465,Sangeetha Mobiles,South
+466,Amazon Store,South
+467,DMart,Online
+468,Reliance Digital,South
+469,Spencer's Retail,West
+470,Big Bazaar,North
+471,Croma Electronics,East
+472,Poorvika Mobiles,West
+473,Reliance Smart,National
+474,More Megastore,Online
+475,Poorvika Mobiles,Online
+476,Digital World Chennai,South
+477,Reliance Smart,East
+478,Spencer's Retail,National
+479,Digital World Chennai,South
+480,Reliance Smart,North
+481,Flipkart Hub,East
+482,Flipkart Hub,West
+483,Reliance Smart,National
+484,Trends Footwear,National
+485,Poorvika Mobiles,Online
+486,Vijay Sales,South
+487,Reliance Digital,West
+488,More Megastore,East
+489,Spencer's Retail,Online
+490,Vijay Sales,South
+491,Reliance Trends,West
+492,Sangeetha Mobiles,West
+493,Big Bazaar,North
+494,Big Bazaar,North
+495,More Megastore,National
+496,Trends Footwear,Online
+497,Big Bazaar,National
+498,Trends Footwear,South
+499,Poorvika Mobiles,East
+500,DMart,North
+501,Croma Electronics,Online
+502,Reliance Digital,West
+503,Poorvika Mobiles,South
+504,Amazon Store,Online
+505,Reliance Trends,National
+506,Digital World Chennai,West
+507,Sangeetha Mobiles,North
+508,DMart,North
+509,Poorvika Mobiles,East
+510,Trends Footwear,National
+511,Croma Electronics,South
+512,DMart,East
+513,Digital World Chennai,West
+514,Amazon Store,North
+515,DMart,West
+516,More Megastore,National
+517,Trends Footwear,National
+518,Croma Electronics,South
+519,Sangeetha Mobiles,West
+520,Amazon Store,National
+521,Digital World Chennai,West
+522,Spencer's Retail,East
+523,Reliance Smart,South
+524,Reliance Smart,West
+525,Vijay Sales,North
+526,Reliance Smart,Online
+527,Spencer's Retail,East
+528,Poorvika Mobiles,National
+529,Sangeetha Mobiles,West
+530,Amazon Store,South
+531,More Megastore,West
+532,Sangeetha Mobiles,South
+533,Reliance Smart,North
+534,Big Bazaar,Online
+535,Amazon Store,South
+536,Spencer's Retail,Online
+537,Big Bazaar,North
+538,Poorvika Mobiles,North
+539,DMart,Online
+540,Reliance Smart,National
+541,Reliance Trends,West
+542,More Megastore,South
+543,Sangeetha Mobiles,East
+544,Reliance Smart,National
+545,More Megastore,National
+546,DMart,West
+547,More Megastore,Online
+548,Amazon Store,North
+549,DMart,National
+550,Sangeetha Mobiles,East
+551,Reliance Trends,National
+552,Flipkart Hub,West
+553,Reliance Trends,North
+554,Croma Electronics,Online
+555,Croma Electronics,National
+556,More Megastore,West
+557,DMart,West
+558,Vijay Sales,South
+559,Reliance Digital,Online
+560,Big Bazaar,North
+561,Poorvika Mobiles,National
+562,Reliance Digital,West
+563,Digital World Chennai,South
+564,Trends Footwear,North
+565,Croma Electronics,West
+566,Sangeetha Mobiles,North
+567,Reliance Smart,Online
+568,DMart,Online
+569,Reliance Digital,East
+570,Reliance Digital,National
+571,Flipkart Hub,Online
+572,Reliance Trends,West
+573,Reliance Smart,National
+574,Digital World Chennai,Online
+575,Croma Electronics,National
+576,Sangeetha Mobiles,National
+577,Croma Electronics,National
+578,Reliance Trends,East
+579,Spencer's Retail,West
+580,Reliance Trends,Online
+581,Flipkart Hub,West
+582,More Megastore,National
+583,Poorvika Mobiles,National
+584,Flipkart Hub,South
+585,Spencer's Retail,West
+586,Poorvika Mobiles,Online
+587,Reliance Smart,East
+588,Vijay Sales,National
+589,Trends Footwear,East
+590,Big Bazaar,North
+591,Big Bazaar,East
+592,Digital World Chennai,East
+593,Poorvika Mobiles,North
+594,More Megastore,East
+595,Poorvika Mobiles,East
+596,Croma Electronics,Online
+597,Flipkart Hub,North
+598,Reliance Trends,North
+599,Reliance Trends,National
+600,Sangeetha Mobiles,Online
+601,Sangeetha Mobiles,West
+602,Big Bazaar,North
+603,Flipkart Hub,National
+604,Sangeetha Mobiles,North
+605,Digital World Chennai,National
+606,Vijay Sales,National
+607,Sangeetha Mobiles,National
+608,Flipkart Hub,East
+609,Reliance Smart,East
+610,Flipkart Hub,Online
+611,More Megastore,North
+612,DMart,East
+613,Croma Electronics,East
+614,More Megastore,Online
+615,Poorvika Mobiles,National
+616,DMart,Online
+617,Poorvika Mobiles,South
+618,Sangeetha Mobiles,Online
+619,Croma Electronics,South
+620,Spencer's Retail,National
+621,Big Bazaar,Online
+622,Trends Footwear,North
+623,Croma Electronics,South
+624,Big Bazaar,National
+625,DMart,National
+626,Sangeetha Mobiles,East
+627,Reliance Digital,South
+628,Amazon Store,East
+629,Trends Footwear,East
+630,Reliance Digital,South
+631,Reliance Trends,National
+632,Amazon Store,East
+633,DMart,South
+634,Reliance Digital,East
+635,Big Bazaar,West
+636,More Megastore,North
+637,Croma Electronics,North
+638,Digital World Chennai,West
+639,Reliance Smart,North
+640,Reliance Trends,North
+641,Vijay Sales,East
+642,Reliance Trends,Online
+643,Big Bazaar,Online
+644,DMart,South
+645,More Megastore,Online
+646,Spencer's Retail,North
+647,Big Bazaar,East
+648,DMart,South
+649,Digital World Chennai,North
+650,Spencer's Retail,North
+651,Reliance Digital,North
+652,Poorvika Mobiles,South
+653,Reliance Digital,National
+654,More Megastore,North
+655,Big Bazaar,North
+656,Poorvika Mobiles,North
+657,Flipkart Hub,West
+658,More Megastore,Online
+659,Trends Footwear,National
+660,Big Bazaar,West
+661,Big Bazaar,Online
+662,Digital World Chennai,North
+663,More Megastore,West
+664,Trends Footwear,Online
+665,Reliance Digital,North
+666,Reliance Trends,North
+667,Digital World Chennai,North
+668,Digital World Chennai,West
+669,Reliance Smart,East
+670,Spencer's Retail,North
+671,Big Bazaar,National
+672,More Megastore,Online
+673,Trends Footwear,West
+674,Croma Electronics,National
+675,Big Bazaar,West
+676,Sangeetha Mobiles,South
+677,Trends Footwear,Online
+678,Flipkart Hub,National
+679,Poorvika Mobiles,Online
+680,Sangeetha Mobiles,National
+681,DMart,East
+682,Amazon Store,West
+683,Trends Footwear,West
+684,Reliance Trends,Online
+685,Reliance Trends,North
+686,Trends Footwear,West
+687,Spencer's Retail,North
+688,Flipkart Hub,Online
+689,Amazon Store,South
+690,Sangeetha Mobiles,North
+691,Reliance Trends,North
+692,Digital World Chennai,National
+693,Reliance Trends,Online
+694,Reliance Digital,National
+695,Croma Electronics,North
+696,Big Bazaar,East
+697,Big Bazaar,Online
+698,Sangeetha Mobiles,National
+699,Sangeetha Mobiles,North
+700,Sangeetha Mobiles,North
+701,Big Bazaar,East
+702,Digital World Chennai,South
+703,Digital World Chennai,National
+704,Big Bazaar,National
+705,Digital World Chennai,East
+706,Big Bazaar,East
+707,Croma Electronics,National
+708,Poorvika Mobiles,National
+709,Reliance Trends,South
+710,More Megastore,South
+711,Croma Electronics,National
+712,More Megastore,West
+713,Reliance Trends,National
+714,Amazon Store,National
+715,More Megastore,South
+716,Vijay Sales,South
+717,Sangeetha Mobiles,Online
+718,Reliance Smart,West
+719,More Megastore,East
+720,More Megastore,National
+721,Amazon Store,National
+722,Big Bazaar,North
+723,Sangeetha Mobiles,North
+724,Vijay Sales,East
+725,DMart,West
+726,Sangeetha Mobiles,National
+727,More Megastore,North
+728,Reliance Trends,West
+729,Poorvika Mobiles,West
+730,Sangeetha Mobiles,National
+731,Reliance Trends,Online
+732,Croma Electronics,South
+733,DMart,West
+734,Reliance Smart,East
+735,Spencer's Retail,National
+736,Spencer's Retail,Online
+737,Poorvika Mobiles,Online
+738,Vijay Sales,East
+739,Reliance Trends,South
+740,Sangeetha Mobiles,East
+741,DMart,North
+742,Amazon Store,National
+743,Flipkart Hub,Online
+744,Big Bazaar,West
+745,Vijay Sales,West
+746,Croma Electronics,South
+747,Amazon Store,Online
+748,Amazon Store,West
+749,Vijay Sales,North
+750,Sangeetha Mobiles,West
+751,Reliance Smart,West
+752,More Megastore,South
+753,More Megastore,Online
+754,Amazon Store,National
+755,Trends Footwear,East
+756,DMart,National
+757,DMart,East
+758,More Megastore,North
+759,Flipkart Hub,West
+760,DMart,South
+761,Trends Footwear,North
+762,Reliance Trends,South
+763,Vijay Sales,East
+764,Reliance Trends,National
+765,More Megastore,National
+766,Big Bazaar,National
+767,Poorvika Mobiles,South
+768,More Megastore,National
+769,Reliance Digital,South
+770,Amazon Store,South
+771,Sangeetha Mobiles,West
+772,Reliance Smart,National
+773,Amazon Store,South
+774,Croma Electronics,East
+775,Reliance Trends,North
+776,Amazon Store,National
+777,Vijay Sales,National
+778,Croma Electronics,West
+779,Trends Footwear,East
+780,Amazon Store,National
+781,Amazon Store,North
+782,Amazon Store,East
+783,Big Bazaar,Online
+784,More Megastore,West
+785,Sangeetha Mobiles,West
+786,Poorvika Mobiles,Online
+787,Reliance Digital,South
+788,Reliance Trends,North
+789,Sangeetha Mobiles,South
+790,Trends Footwear,East
+791,Spencer's Retail,National
+792,Spencer's Retail,East
+793,DMart,West
+794,More Megastore,Online
+795,Digital World Chennai,West
+796,More Megastore,East
+797,Reliance Smart,West
+798,Reliance Trends,North
+799,Reliance Trends,National
+800,More Megastore,Online
+801,Croma Electronics,East
+802,Spencer's Retail,South
+803,Big Bazaar,South
+804,DMart,South
+805,Reliance Digital,North
+806,Flipkart Hub,West
+807,Digital World Chennai,National
+808,DMart,West
+809,More Megastore,East
+810,Reliance Smart,East
+811,DMart,North
+812,Spencer's Retail,National
+813,Spencer's Retail,East
+814,Poorvika Mobiles,National
+815,Croma Electronics,National
+816,Vijay Sales,Online
+817,Amazon Store,West
+818,More Megastore,West
+819,More Megastore,East
+820,Sangeetha Mobiles,South
+821,Reliance Trends,Online
+822,Big Bazaar,North
+823,Reliance Smart,North
+824,More Megastore,East
+825,More Megastore,National
+826,Reliance Trends,West
+827,DMart,South
+828,Big Bazaar,West
+829,DMart,South
+830,Sangeetha Mobiles,North
+831,Trends Footwear,South
+832,Reliance Smart,North
+833,More Megastore,West
+834,Digital World Chennai,South
+835,Flipkart Hub,East
+836,Reliance Digital,South
+837,More Megastore,North
+838,Reliance Digital,Online
+839,Flipkart Hub,West
+840,Reliance Trends,South
+841,Trends Footwear,West
+842,Amazon Store,West
+843,Digital World Chennai,West
+844,Amazon Store,National
+845,Big Bazaar,Online
+846,Digital World Chennai,National
+847,Poorvika Mobiles,South
+848,Digital World Chennai,Online
+849,Reliance Smart,North
+850,Spencer's Retail,Online
+851,DMart,South
+852,Reliance Trends,Online
+853,Vijay Sales,National
+854,Spencer's Retail,Online
+855,Reliance Trends,North
+856,Croma Electronics,West
+857,Spencer's Retail,South
+858,Trends Footwear,National
+859,Poorvika Mobiles,South
+860,Croma Electronics,South
+861,More Megastore,National
+862,Big Bazaar,West
+863,Spencer's Retail,Online
+864,DMart,East
+865,Sangeetha Mobiles,Online
+866,Spencer's Retail,East
+867,Amazon Store,East
+868,Croma Electronics,East
+869,Vijay Sales,North
+870,Amazon Store,East
+871,More Megastore,East
+872,Trends Footwear,South
+873,Reliance Digital,Online
+874,Trends Footwear,South
+875,Trends Footwear,South
+876,DMart,Online
+877,Sangeetha Mobiles,Online
+878,More Megastore,South
+879,Big Bazaar,National
+880,Vijay Sales,North
+881,Sangeetha Mobiles,North
+882,Reliance Trends,East
+883,Reliance Trends,West
+884,Trends Footwear,National
+885,Poorvika Mobiles,Online
+886,Sangeetha Mobiles,Online
+887,Reliance Digital,National
+888,Flipkart Hub,South
+889,Reliance Trends,Online
+890,Big Bazaar,East
+891,Reliance Digital,Online
+892,Spencer's Retail,National
+893,Big Bazaar,North
+894,Trends Footwear,Online
+895,Flipkart Hub,East
+896,Amazon Store,East
+897,Reliance Smart,East
+898,Digital World Chennai,West
+899,Reliance Smart,West
+900,Poorvika Mobiles,East
+901,More Megastore,East
+902,Trends Footwear,East
+903,Trends Footwear,East
+904,Reliance Trends,West
+905,Poorvika Mobiles,Online
+906,Amazon Store,East
+907,Big Bazaar,Online
+908,Poorvika Mobiles,National
+909,Reliance Trends,National
+910,Sangeetha Mobiles,West
+911,DMart,East
+912,More Megastore,North
+913,DMart,West
+914,Big Bazaar,South
+915,Flipkart Hub,North
+916,Reliance Digital,East
+917,Trends Footwear,West
+918,Flipkart Hub,Online
+919,Flipkart Hub,North
+920,Trends Footwear,Online
+921,Amazon Store,Online
+922,Amazon Store,North
+923,Flipkart Hub,North
+924,Spencer's Retail,National
+925,Sangeetha Mobiles,National
+926,Digital World Chennai,East
+927,Reliance Digital,West
+928,Croma Electronics,East
+929,DMart,National
+930,Reliance Digital,South
+931,Trends Footwear,National
+932,Reliance Smart,South
+933,Reliance Digital,Online
+934,Poorvika Mobiles,East
+935,More Megastore,National
+936,Spencer's Retail,North
+937,Poorvika Mobiles,West
+938,Flipkart Hub,North
+939,Amazon Store,North
+940,Vijay Sales,Online
+941,Big Bazaar,North
+942,Digital World Chennai,Online
+943,Big Bazaar,North
+944,Poorvika Mobiles,East
+945,Poorvika Mobiles,South
+946,DMart,Online
+947,Reliance Digital,North
+948,Flipkart Hub,North
+949,Reliance Smart,East
+950,Sangeetha Mobiles,Online
+951,Digital World Chennai,South
+952,DMart,West
+953,Digital World Chennai,North
+954,More Megastore,West
+955,Reliance Smart,North
+956,Vijay Sales,Online
+957,Trends Footwear,West
+958,Vijay Sales,National
+959,Croma Electronics,North
+960,DMart,North
+961,Vijay Sales,West
+962,Reliance Trends,West
+963,Reliance Trends,National
+964,Vijay Sales,East
+965,DMart,Online
+966,Sangeetha Mobiles,West
+967,Digital World Chennai,National
+968,Reliance Digital,National
+969,Poorvika Mobiles,East
+970,Croma Electronics,National
+971,Reliance Digital,East
+972,Reliance Digital,National
+973,More Megastore,North
+974,More Megastore,East
+975,Digital World Chennai,National
+976,Sangeetha Mobiles,West
+977,Reliance Trends,West
+978,DMart,West
+979,Amazon Store,East
+980,Trends Footwear,East
+981,Digital World Chennai,Online
+982,Digital World Chennai,West
+983,Spencer's Retail,National
+984,Vijay Sales,National
+985,Reliance Digital,East
+986,Vijay Sales,East
+987,Amazon Store,Online
+988,Vijay Sales,North
+989,Flipkart Hub,Online
+990,Reliance Digital,West
+991,Trends Footwear,West
+992,Vijay Sales,North
+993,Big Bazaar,East
+994,Croma Electronics,West
+995,Flipkart Hub,West
+996,More Megastore,West
+997,DMart,National
+998,Amazon Store,National
+999,Spencer's Retail,Online
+1000,Vijay Sales,West
